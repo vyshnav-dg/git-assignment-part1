@@ -1,2 +1,1 @@
-print("Howdy world")
-print("Hajimemashite sekai!")
+print("Hello world, we are well")
